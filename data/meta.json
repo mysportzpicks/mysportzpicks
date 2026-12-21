@@ -1,0 +1,907 @@
+{
+  "schema": "mysportzpicks-static-v1",
+  "generated_at": "2026-12-21T03:36:28Z",
+  "generated_at_et": "2026-12-20T22:36:28-05:00",
+  "leagues": {
+    "bundesliga": {
+      "schedule": 20,
+      "teams": 18,
+      "player_stats": 216,
+      "betting_lines": 12,
+      "players": 549
+    },
+    "college_hockey": {
+      "schedule": 109,
+      "teams": 116,
+      "players": 504
+    },
+    "epl": {
+      "schedule": 36,
+      "teams": 20,
+      "player_stats": 240,
+      "betting_lines": 26,
+      "players": 618
+    },
+    "eredivisie": {
+      "schedule": 20,
+      "teams": 18,
+      "player_stats": 216,
+      "betting_lines": 14,
+      "players": 564
+    },
+    "laliga": {
+      "schedule": 26,
+      "teams": 20,
+      "player_stats": 240,
+      "betting_lines": 15,
+      "players": 663
+    },
+    "ligue1": {
+      "schedule": 21,
+      "teams": 18,
+      "player_stats": 216,
+      "betting_lines": 13,
+      "players": 559
+    },
+    "mens_cbase": {
+      "schedule": 103,
+      "teams": 438,
+      "player_stats": 765,
+      "betting_lines": 21,
+      "players": 3148
+    },
+    "mens_cbb": {
+      "schedule": 924,
+      "teams": 365,
+      "player_stats": 5977,
+      "betting_lines": 207,
+      "players": 2916
+    },
+    "mlb": {
+      "schedule": 71,
+      "teams": 30,
+      "player_stats": 788,
+      "injuries": 148,
+      "betting_lines": 21,
+      "players": 1223
+    },
+    "mls": {
+      "schedule": 26,
+      "teams": 30,
+      "player_stats": 360,
+      "betting_lines": 21,
+      "players": 928
+    },
+    "nba": {
+      "schedule": 162,
+      "teams": 30,
+      "player_stats": 580,
+      "injuries": 156,
+      "betting_lines": 34,
+      "players": 529,
+      "news": 65
+    },
+    "ncaaf": {
+      "schedule": 954,
+      "teams": 500,
+      "player_stats": 3490,
+      "injuries": 3,
+      "betting_lines": 57,
+      "players": 5364
+    },
+    "nfl": {
+      "schedule": 351,
+      "teams": 32,
+      "player_stats": 780,
+      "injuries": 1809,
+      "betting_lines": 54,
+      "players": 2596,
+      "news": 103
+    },
+    "nhl": {
+      "schedule": 161,
+      "teams": 32,
+      "player_stats": 367,
+      "injuries": 123,
+      "betting_lines": 39,
+      "players": 871,
+      "news": 60
+    },
+    "nwsl": {
+      "schedule": 9,
+      "teams": 16,
+      "player_stats": 312,
+      "betting_lines": 9,
+      "players": 424
+    },
+    "seriea": {
+      "schedule": 26,
+      "teams": 20,
+      "player_stats": 240,
+      "betting_lines": 16,
+      "players": 668
+    },
+    "ucl": {
+      "schedule": 18,
+      "teams": 36,
+      "player_stats": 432,
+      "betting_lines": 9,
+      "players": 1213
+    },
+    "uel": {
+      "schedule": 18,
+      "teams": 36,
+      "player_stats": 432,
+      "betting_lines": 18,
+      "players": 1218
+    },
+    "ufl": {
+      "schedule": 43,
+      "teams": 8,
+      "betting_lines": 30
+    },
+    "wnba": {
+      "schedule": 44,
+      "teams": 15,
+      "player_stats": 375,
+      "injuries": 53,
+      "betting_lines": 21,
+      "players": 225
+    },
+    "womens_cbb": {
+      "schedule": 838,
+      "teams": 363,
+      "player_stats": 5483,
+      "betting_lines": 35,
+      "players": 2580
+    },
+    "womens_softball": {
+      "schedule": 35,
+      "teams": 447,
+      "player_stats": 0,
+      "players": 1342
+    },
+    "womens_volleyball": {
+      "schedule": 110,
+      "teams": 351,
+      "player_stats": 0,
+      "players": 1486
+    }
+  },
+  "files": [
+    {
+      "path": "data/bundesliga/betting_lines.json",
+      "bytes": 4400,
+      "changed": false,
+      "sha256": "2ed0f6e6d9650eebc3029a715f18e7e836c06c8aa30d4f21617df856f56467cd"
+    },
+    {
+      "path": "data/bundesliga/player_stats.json",
+      "bytes": 129157,
+      "changed": false,
+      "sha256": "eae5a1d0403129b0b7773c26967b9804459bbc7bade5d5cbeea01dadc94111b4"
+    },
+    {
+      "path": "data/bundesliga/players.json",
+      "bytes": 196738,
+      "changed": false,
+      "sha256": "d67f19ef6120fdcc7ce43191787772b4c2d84933dd1342ba41cf54ce8402aa74"
+    },
+    {
+      "path": "data/bundesliga/schedule.json",
+      "bytes": 16408,
+      "changed": false,
+      "sha256": "32855805d58270c9f34e3baf4db1e56b5092b766f834e1270d788bed0eb02864"
+    },
+    {
+      "path": "data/bundesliga/teams.json",
+      "bytes": 10130,
+      "changed": false,
+      "sha256": "1ed61b9df549ad022d6e3caffde15acf091216af9d4fe9dcd4345c6c33c57e87"
+    },
+    {
+      "path": "data/college_hockey/players.json",
+      "bytes": 180937,
+      "changed": false,
+      "sha256": "c8f2b651bdfdf795b041befa46787cc8387a077ba88026433baa24fc9bdb4525"
+    },
+    {
+      "path": "data/college_hockey/schedule.json",
+      "bytes": 91293,
+      "changed": false,
+      "sha256": "ac19d9d05b0756fd35783b1927ae0123929af1ccc5108f94eeeb8b1d4f5e7fda"
+    },
+    {
+      "path": "data/college_hockey/teams.json",
+      "bytes": 62784,
+      "changed": false,
+      "sha256": "a9b1c124d250ee10585fe6d3bf41a94666da22109c94c574fa5f12fb4f07f7bc"
+    },
+    {
+      "path": "data/counts.json",
+      "bytes": 11979,
+      "changed": false,
+      "sha256": "9eddeb011172936954d7da38c320a9db65d87bb5bc2da7a286292582fb5473fc"
+    },
+    {
+      "path": "data/epl/betting_lines.json",
+      "bytes": 9428,
+      "changed": false,
+      "sha256": "dda231ccb4fc087bdc58f142383bb5f50cbcb38616452eab3a4bccb1051bbd8c"
+    },
+    {
+      "path": "data/epl/player_stats.json",
+      "bytes": 143794,
+      "changed": false,
+      "sha256": "c67b8a24eb173a083d0dd8504f92cdc2d8110ad05ce5d148b3fc1126dd78c389"
+    },
+    {
+      "path": "data/epl/players.json",
+      "bytes": 221639,
+      "changed": false,
+      "sha256": "36094e457462f2fc86047ecbb83e8f0cc0737accd954868ed2894e001d418e1a"
+    },
+    {
+      "path": "data/epl/schedule.json",
+      "bytes": 29226,
+      "changed": false,
+      "sha256": "9b780b34a64395ae3b2bd50b261ed48b334ddd3ccbf1e3db792f79c81a970cbd"
+    },
+    {
+      "path": "data/epl/teams.json",
+      "bytes": 11056,
+      "changed": false,
+      "sha256": "d0c750523af92561b23aac279814b1cb6b5ddf45ab3822d69f89ccda1852b2c8"
+    },
+    {
+      "path": "data/eredivisie/betting_lines.json",
+      "bytes": 5118,
+      "changed": false,
+      "sha256": "bcd84795c8ea9b62c81b8a6a25e42677817f995e96f90c7ef2f162e0c27c996b"
+    },
+    {
+      "path": "data/eredivisie/player_stats.json",
+      "bytes": 154637,
+      "changed": false,
+      "sha256": "f578cf3c84ec9b1c45d79ba468e30a369dfc9dd3a3403b0cd8f34f2d02fafab9"
+    },
+    {
+      "path": "data/eredivisie/players.json",
+      "bytes": 230033,
+      "changed": false,
+      "sha256": "e6b0acf3e2a7c1593f4aa462039b6af13a7cf11862a6df395c58d0571c85eae9"
+    },
+    {
+      "path": "data/eredivisie/schedule.json",
+      "bytes": 16187,
+      "changed": false,
+      "sha256": "5caa7de14623ae29e1d52f7363c5532a8f0c50c321926845a05a2796275b5561"
+    },
+    {
+      "path": "data/eredivisie/teams.json",
+      "bytes": 10046,
+      "changed": false,
+      "sha256": "7f82dde72b364083c2405e2a93c138608cf228c83149691009e1ceb958e312ec"
+    },
+    {
+      "path": "data/laliga/betting_lines.json",
+      "bytes": 5475,
+      "changed": false,
+      "sha256": "c88ad5813eb77cd2a86d31ab45b00ece2384393fa3725c4427073f3071c2ae2d"
+    },
+    {
+      "path": "data/laliga/player_stats.json",
+      "bytes": 142685,
+      "changed": false,
+      "sha256": "910d7d72d520c5f551b2a99860315dd641543d6fb34cff21551dc9c8fda786f7"
+    },
+    {
+      "path": "data/laliga/players.json",
+      "bytes": 236648,
+      "changed": false,
+      "sha256": "40ad3ff9b7fdb0314cb5b3224734815c9932e4bcdfe1aab79310e5355b97496d"
+    },
+    {
+      "path": "data/laliga/schedule.json",
+      "bytes": 20956,
+      "changed": false,
+      "sha256": "95db94b74c1f773b9dabd98145efed53b3fbd05ada583bbdb743890f0d3b175e"
+    },
+    {
+      "path": "data/laliga/teams.json",
+      "bytes": 10959,
+      "changed": false,
+      "sha256": "64225272c5647b88e266acbbd5b8b469af65ade84bb4d3c6b3f721aecb501760"
+    },
+    {
+      "path": "data/leagues.json",
+      "bytes": 9132,
+      "changed": false,
+      "sha256": "e686170c682d7d9666d636fa8aa5212b1f6cd7df0df24d0b3bb500035fcd4b95"
+    },
+    {
+      "path": "data/ligue1/betting_lines.json",
+      "bytes": 4758,
+      "changed": false,
+      "sha256": "7cc9fe146a0935d3dc4bb0bf00c5e9917b5618ce53128874dcff15d7ed3a9343"
+    },
+    {
+      "path": "data/ligue1/player_stats.json",
+      "bytes": 129783,
+      "changed": false,
+      "sha256": "502740dad00f677f13686a7058493702afd42cba8dc673d57adc2f7f79305e87"
+    },
+    {
+      "path": "data/ligue1/players.json",
+      "bytes": 199971,
+      "changed": false,
+      "sha256": "f979c585d3fe0f562d833922d2d2345f9140ba3cd3368a664f52d1ca2338d4a2"
+    },
+    {
+      "path": "data/ligue1/schedule.json",
+      "bytes": 16830,
+      "changed": false,
+      "sha256": "e53306b753cec941cf23992602d93af785ce664f111dbcb76107ba3237f8b498"
+    },
+    {
+      "path": "data/ligue1/teams.json",
+      "bytes": 9660,
+      "changed": false,
+      "sha256": "cb3faa7437e92d924c98dc6f22a56a87e579648214e561907bcde91641aa0e7f"
+    },
+    {
+      "path": "data/mens_cbase/betting_lines.json",
+      "bytes": 7672,
+      "changed": false,
+      "sha256": "973755ac05f78f5acfe33de07cfb684a9e9a9938f8c1263985890abc4a51feb0"
+    },
+    {
+      "path": "data/mens_cbase/player_stats.json",
+      "bytes": 451869,
+      "changed": false,
+      "sha256": "e593896d632d460128621524c0b307e7ee736e738e372676d9d320d060bb8d19"
+    },
+    {
+      "path": "data/mens_cbase/players.json",
+      "bytes": 1075646,
+      "changed": false,
+      "sha256": "3cb3cc3f2852821b82758dff13bd6a2d0333a22d3335ec8dbb52c41c3c695294"
+    },
+    {
+      "path": "data/mens_cbase/schedule.json",
+      "bytes": 90169,
+      "changed": false,
+      "sha256": "301d654ca2f49d377a6c7e5d1b14869bce2b92f2d28c95a76b06c0b10a57fc92"
+    },
+    {
+      "path": "data/mens_cbase/teams.json",
+      "bytes": 239341,
+      "changed": false,
+      "sha256": "2555e2ba0be2a3fb9a917fe91d07aae1ad54ffd5e17685606182374a2026c9b6"
+    },
+    {
+      "path": "data/mens_cbb/betting_lines.json",
+      "bytes": 75138,
+      "changed": false,
+      "sha256": "d3c1790ebb82412b8267199ca6e3b74cb0b3da4df93e7b0a6d198db99b253176"
+    },
+    {
+      "path": "data/mens_cbb/player_stats.json",
+      "bytes": 4514866,
+      "changed": false,
+      "sha256": "b6966504d98ec95ce91a5725cc8f4c06260b1f85c8982b2a3c7a6e319bbb5d85"
+    },
+    {
+      "path": "data/mens_cbb/players.json",
+      "bytes": 1195189,
+      "changed": false,
+      "sha256": "37c747b8e3fbc51de8e73706f6daa51fd686633e6bd0eb283910abeba96d3da3"
+    },
+    {
+      "path": "data/mens_cbb/schedule.json",
+      "bytes": 772594,
+      "changed": true,
+      "sha256": "a644201808512b6f681b5cbca291f3de3231c38cecd525f47d73c41085feccf2"
+    },
+    {
+      "path": "data/mens_cbb/teams.json",
+      "bytes": 203472,
+      "changed": false,
+      "sha256": "9b9696f6930af195e55e123d599e6bbcf5045022e248ce4c981daf14c3bc6540"
+    },
+    {
+      "path": "data/mlb/betting_lines.json",
+      "bytes": 7576,
+      "changed": false,
+      "sha256": "e1b568a2bc19aa47944eacf4a7166b5b7119180dcae21b0fc000463cc242859a"
+    },
+    {
+      "path": "data/mlb/injuries.json",
+      "bytes": 68706,
+      "changed": false,
+      "sha256": "71d12e21e077de6186a3f4299dc81165c8046d67c1f626fd922d017cdc883b8e"
+    },
+    {
+      "path": "data/mlb/player_stats.json",
+      "bytes": 537313,
+      "changed": false,
+      "sha256": "77c34917d199768d37470996fe838396cad1cb2baa49cf8708036c340f0a7917"
+    },
+    {
+      "path": "data/mlb/players.json",
+      "bytes": 512760,
+      "changed": false,
+      "sha256": "1fc6a1b6dfb853097223fb70993ea3b9609b6c46295ed879d50344c9529e32b8"
+    },
+    {
+      "path": "data/mlb/schedule.json",
+      "bytes": 59787,
+      "changed": false,
+      "sha256": "d52ae2d8179ba2b4839ca20963e6c7d53fc5a7e139b25b73f1b8ea5d47c3b459"
+    },
+    {
+      "path": "data/mlb/teams.json",
+      "bytes": 16169,
+      "changed": false,
+      "sha256": "8c173c0ca6593f7a7daa376ada6f0ea3a9a0741aaff84e9fd8ef8531a0aafa6f"
+    },
+    {
+      "path": "data/mls/betting_lines.json",
+      "bytes": 7529,
+      "changed": false,
+      "sha256": "9259cfda5d78c847d72ba4e236e407477c829f1ca3b33f64ba25c578a3c9429d"
+    },
+    {
+      "path": "data/mls/player_stats.json",
+      "bytes": 234320,
+      "changed": false,
+      "sha256": "a2fa5a77c48a9e2d61a999e4b31e5ff1c557e52d95e47c48f361b801a4d65a2f"
+    },
+    {
+      "path": "data/mls/players.json",
+      "bytes": 349496,
+      "changed": false,
+      "sha256": "310a43d208da4abbed0aafcdcb5f71cb22493e2faf3679ab26754f3d56afa6e7"
+    },
+    {
+      "path": "data/mls/schedule.json",
+      "bytes": 21489,
+      "changed": false,
+      "sha256": "a95f3b5c587d6b5cbcb914dcd2456f94787f9c7d9d441bc4db380e95fc60287f"
+    },
+    {
+      "path": "data/mls/teams.json",
+      "bytes": 16926,
+      "changed": false,
+      "sha256": "4b8d90ff542475588ea0517253b3b97eab1602b250a6d932444edd31aaa15be7"
+    },
+    {
+      "path": "data/nba/betting_lines.json",
+      "bytes": 12429,
+      "changed": false,
+      "sha256": "75464d7451585e6029b81a10c110e5eef7a6f6194932d9978ae894e81b968b4d"
+    },
+    {
+      "path": "data/nba/injuries.json",
+      "bytes": 70552,
+      "changed": false,
+      "sha256": "5b0ed6f7dad6f810f3aba0c59957bc099cb02e792fca7df3e39a49a3ee9e3ff1"
+    },
+    {
+      "path": "data/nba/news.json",
+      "bytes": 208177,
+      "changed": false,
+      "sha256": "14f1ece7ad0a6286fdcf906cc5b453ac469db7750d71d10604f52476518b15b4"
+    },
+    {
+      "path": "data/nba/player_stats.json",
+      "bytes": 408045,
+      "changed": false,
+      "sha256": "b9c0ce54434b60c411b7ac03f05ed41b49c5ebc4abfe99b77e0ff70f10bdcaf0"
+    },
+    {
+      "path": "data/nba/players.json",
+      "bytes": 221484,
+      "changed": false,
+      "sha256": "911fb3a5f043280aa1c5cb4c74e9bfb9c20edb1eaf866ccaa4ceb5777d578ed6"
+    },
+    {
+      "path": "data/nba/schedule.json",
+      "bytes": 136656,
+      "changed": true,
+      "sha256": "c10a5b9c2df39bbcb31b478fc94b7708640a7dae7801054dc7ebd0422a75e0fd"
+    },
+    {
+      "path": "data/nba/teams.json",
+      "bytes": 16196,
+      "changed": false,
+      "sha256": "d5f45606e19992532132a508e658718c8523100e53ddc821d580537d6b09313a"
+    },
+    {
+      "path": "data/ncaaf/betting_lines.json",
+      "bytes": 20383,
+      "changed": false,
+      "sha256": "354cd218744342966cdc1e852d8ce9e04a609fe003ae0aaf4323e66e42234833"
+    },
+    {
+      "path": "data/ncaaf/injuries.json",
+      "bytes": 1427,
+      "changed": false,
+      "sha256": "c3a8cdc2bf58fc2029000e5bdc2f900146e58c39912012a6bb2e151c535dc399"
+    },
+    {
+      "path": "data/ncaaf/player_stats.json",
+      "bytes": 2608637,
+      "changed": false,
+      "sha256": "fe2c6d2a3af9c59cc759a438590bd58ed8a7971f250223f77f0c8167378c3afb"
+    },
+    {
+      "path": "data/ncaaf/players.json",
+      "bytes": 2320406,
+      "changed": false,
+      "sha256": "8304a00f72742abe8765ea0112bb8dc8e9d0b0d4e884198dbafa396656d9c0e0"
+    },
+    {
+      "path": "data/ncaaf/schedule.json",
+      "bytes": 787475,
+      "changed": false,
+      "sha256": "97b469c938c66983e8d4cc2cdeb889f22ff7ee90e824a659d29b1fc112be2c23"
+    },
+    {
+      "path": "data/ncaaf/teams.json",
+      "bytes": 276228,
+      "changed": false,
+      "sha256": "e44c9b0cfc65ea41f2d8391f3cb59d624ccbed0fe15a701707d1227a0580322a"
+    },
+    {
+      "path": "data/news_ticker.json",
+      "bytes": 1960,
+      "changed": false,
+      "sha256": "3ec9f5157bf8beac1f422996258614bba334ef104d84e4de1650b231ef7dfb24"
+    },
+    {
+      "path": "data/nfl/betting_lines.json",
+      "bytes": 19456,
+      "changed": false,
+      "sha256": "1cc217bec147dda8772a637cff55ea62776b1bbc23ef4e6cc0ad0fa9eee1f883"
+    },
+    {
+      "path": "data/nfl/injuries.json",
+      "bytes": 807855,
+      "changed": false,
+      "sha256": "b6600149dcec5c4d6178d769c37d5dce4e59cc749457f58b55c16ed36de481f4"
+    },
+    {
+      "path": "data/nfl/news.json",
+      "bytes": 432067,
+      "changed": false,
+      "sha256": "8c3442afff35053ef8f82c88a4a5904c48c928c220559f0604e83c8df667873f"
+    },
+    {
+      "path": "data/nfl/player_stats.json",
+      "bytes": 516749,
+      "changed": false,
+      "sha256": "b6ffc73f79755c1fd1ccb184cdfd2b25597a57bd837dec11d5a2093332a6309e"
+    },
+    {
+      "path": "data/nfl/players.json",
+      "bytes": 1119279,
+      "changed": false,
+      "sha256": "af2951a0c8371c4feb63510057158a7d35f0c926158d1a3ca3d82bcf3e655c3f"
+    },
+    {
+      "path": "data/nfl/schedule.json",
+      "bytes": 291363,
+      "changed": true,
+      "sha256": "fc47449456e0addd506b479876e62da3ee62fa61e477720a54b9ea23f479deef"
+    },
+    {
+      "path": "data/nfl/teams.json",
+      "bytes": 17287,
+      "changed": false,
+      "sha256": "666f41207780a87a228eae52285ddbd339e43fce6276a1289e329a39d80b094e"
+    },
+    {
+      "path": "data/nhl/betting_lines.json",
+      "bytes": 14105,
+      "changed": false,
+      "sha256": "69679845945c4a7294ca36e082ec0529fcaef2cd031434d022afb95d0f0f5ce3"
+    },
+    {
+      "path": "data/nhl/injuries.json",
+      "bytes": 54012,
+      "changed": false,
+      "sha256": "210aba52a6cbb2fb033bc9f24026f14423629f998ea2ab4fa116315e5a55b278"
+    },
+    {
+      "path": "data/nhl/news.json",
+      "bytes": 232349,
+      "changed": false,
+      "sha256": "d3c9468d0f6a1f576852282e380acdd58df86722e5848c297a3f64460a452feb"
+    },
+    {
+      "path": "data/nhl/player_stats.json",
+      "bytes": 244269,
+      "changed": false,
+      "sha256": "70c61d3d039d640abf5f5f7ec4487f84eed70075e257d1b869438a1f3ae0bd77"
+    },
+    {
+      "path": "data/nhl/players.json",
+      "bytes": 367640,
+      "changed": false,
+      "sha256": "fff8f6b9b34bd7e8b8995ade55ed3145c720652b0e44314588d8c7e579fb49b7"
+    },
+    {
+      "path": "data/nhl/schedule.json",
+      "bytes": 137400,
+      "changed": false,
+      "sha256": "9387854f573ede270232347b5a3db3bc13cbccb2783cc63e22176c04aa59b7f1"
+    },
+    {
+      "path": "data/nhl/teams.json",
+      "bytes": 17702,
+      "changed": false,
+      "sha256": "ee6caedacb510f6ce01290eec6641753560bf887a9dbb77dc514af457c527591"
+    },
+    {
+      "path": "data/nwsl/betting_lines.json",
+      "bytes": 3313,
+      "changed": false,
+      "sha256": "ee753ac87390ba3d248ccb3934a5647c09214b2a5739b16a5d1cbe4b0e8b6927"
+    },
+    {
+      "path": "data/nwsl/player_stats.json",
+      "bytes": 201516,
+      "changed": false,
+      "sha256": "43162bb486a10d3144bae658a8b799d53e3f05a63caa8a7105d0b9c1f3fad5aa"
+    },
+    {
+      "path": "data/nwsl/players.json",
+      "bytes": 172404,
+      "changed": false,
+      "sha256": "cd2edc36c4ecaf29e8ec4811f356d2e851d2d2f50ab14241af27c7ca91e429dd"
+    },
+    {
+      "path": "data/nwsl/schedule.json",
+      "bytes": 7500,
+      "changed": false,
+      "sha256": "4bb68d8679606637484fd7e8cd7fdbbd3756d00bd2f7e05e66abf8c328cda65a"
+    },
+    {
+      "path": "data/nwsl/teams.json",
+      "bytes": 9098,
+      "changed": false,
+      "sha256": "2a8016aa0ddc2b0a46c188eb806ca7a290d90e6c92092158c0b404bfde154f51"
+    },
+    {
+      "path": "data/predictors.json",
+      "bytes": 999935,
+      "changed": false,
+      "sha256": "ee51c7dd24aa035be40eeea922849583a6cb49237a140862d65684cfcba5b00c"
+    },
+    {
+      "path": "data/seriea/betting_lines.json",
+      "bytes": 5830,
+      "changed": false,
+      "sha256": "1f49e8a8cf60c19ae3d10385740deac65443eb20328c7df5b5269d59db84e2a6"
+    },
+    {
+      "path": "data/seriea/player_stats.json",
+      "bytes": 145739,
+      "changed": false,
+      "sha256": "a5d32b1895d1b5009a39e9eb0bcfe860523196bdf5b4b077be2e842b1ca31d87"
+    },
+    {
+      "path": "data/seriea/players.json",
+      "bytes": 239958,
+      "changed": false,
+      "sha256": "0ab5f26d00a4d78a647912726580665a264c5127fbd7d9375bd087ba11c7d4f6"
+    },
+    {
+      "path": "data/seriea/schedule.json",
+      "bytes": 20706,
+      "changed": false,
+      "sha256": "402fcb7ee5d3edf0f32d63c0adb4684f2cd2b75676f43278ff3bba36f9ade200"
+    },
+    {
+      "path": "data/seriea/teams.json",
+      "bytes": 10808,
+      "changed": false,
+      "sha256": "a5c862f89150b10e3d96607fa30836894ff45cf8a71e6460e317c28e1c36a2c9"
+    },
+    {
+      "path": "data/ucl/betting_lines.json",
+      "bytes": 3306,
+      "changed": false,
+      "sha256": "a5841c4ba0ed6882cafc016d2898eb13d0b97115a416443f5c40d3a53188a347"
+    },
+    {
+      "path": "data/ucl/player_stats.json",
+      "bytes": 261880,
+      "changed": false,
+      "sha256": "db9711892d5f4927d36c6d01d4bc1d44051b3a358150fa51182f4e3847293e32"
+    },
+    {
+      "path": "data/ucl/players.json",
+      "bytes": 437192,
+      "changed": false,
+      "sha256": "23464d0da5da106b1f206c8d5102426a65df74b7a81695b91b827442bf93853d"
+    },
+    {
+      "path": "data/ucl/schedule.json",
+      "bytes": 14603,
+      "changed": false,
+      "sha256": "08dc39b3076b5152d31a0d3f757f6875a460ac62733661ee7dd1c8037811840d"
+    },
+    {
+      "path": "data/ucl/teams.json",
+      "bytes": 19765,
+      "changed": false,
+      "sha256": "2ea8b565fcb278b3e376d1d78b75e7c6284e91ae1a059709e589b7cb1c368870"
+    },
+    {
+      "path": "data/uel/betting_lines.json",
+      "bytes": 6554,
+      "changed": false,
+      "sha256": "4d5de8d711ae4f7df455a193af1601e23c02f612f7c54afa1ea74c3b128f353b"
+    },
+    {
+      "path": "data/uel/player_stats.json",
+      "bytes": 263384,
+      "changed": false,
+      "sha256": "98e36618140a3682fe86ebd91f5a9e4f320bb56933d14c41f8f8347fef595ef8"
+    },
+    {
+      "path": "data/uel/players.json",
+      "bytes": 439946,
+      "changed": false,
+      "sha256": "752e589bd24c852ab29613f25a9273415d4ddf30b2fb676741f777f9f1273280"
+    },
+    {
+      "path": "data/uel/schedule.json",
+      "bytes": 14723,
+      "changed": false,
+      "sha256": "3199867573a4eb2574a6440cd7874bc46ca58af2970be982a24370b7f5bf2be0"
+    },
+    {
+      "path": "data/uel/teams.json",
+      "bytes": 19942,
+      "changed": false,
+      "sha256": "915ab4c8b6ac6acab97eac82c8eb0a0d0cf0e15cb87554ce7b3ce97c8cc85e55"
+    },
+    {
+      "path": "data/ufl/betting_lines.json",
+      "bytes": 10915,
+      "changed": false,
+      "sha256": "d4c147fadc9d62f351af6d7bf5156abd03001913e1aa3b70b6601b6fe8aa6425"
+    },
+    {
+      "path": "data/ufl/schedule.json",
+      "bytes": 36222,
+      "changed": false,
+      "sha256": "b9a0d28813788d1309aab2b418ff0200ecfc37385389886574a50c823d4ff9a5"
+    },
+    {
+      "path": "data/ufl/teams.json",
+      "bytes": 4441,
+      "changed": false,
+      "sha256": "dfe6e8aa0b927127abd527060dce690059ba3fb977e01570b7a3029415882d8a"
+    },
+    {
+      "path": "data/wnba/betting_lines.json",
+      "bytes": 7728,
+      "changed": false,
+      "sha256": "7f6b52380c88ff85926b525c862e3aeb8499cf88fff18bf6c62723ae9c85d30b"
+    },
+    {
+      "path": "data/wnba/injuries.json",
+      "bytes": 22318,
+      "changed": false,
+      "sha256": "7cc448e579db8ae2b667acda403d5b3ee287bc10bf78aeb927485590494415d2"
+    },
+    {
+      "path": "data/wnba/player_stats.json",
+      "bytes": 254446,
+      "changed": false,
+      "sha256": "b3339ff954fbcb408d3f1b9333e7c47afd7dc3610767dc8c539aaa3761005f3b"
+    },
+    {
+      "path": "data/wnba/players.json",
+      "bytes": 92801,
+      "changed": false,
+      "sha256": "0bdfaf97fbae7164a49b40551b049bbf7ad93df23fc5d46936ce7b6ad2481880"
+    },
+    {
+      "path": "data/wnba/schedule.json",
+      "bytes": 36329,
+      "changed": false,
+      "sha256": "b2c9bc96f780820acd6cecbf610a6bc2abcfee978a52816daf6b704457318d43"
+    },
+    {
+      "path": "data/wnba/teams.json",
+      "bytes": 8065,
+      "changed": false,
+      "sha256": "e519c7454e282353f2d383ad07b47e2935b55f651c10dfadb026f28214e45646"
+    },
+    {
+      "path": "data/womens_cbb/betting_lines.json",
+      "bytes": 12860,
+      "changed": false,
+      "sha256": "d0b18fd3a733bf75eeb4d6efabceb3271a79c10ab80bd4c11be16f1d4914848c"
+    },
+    {
+      "path": "data/womens_cbb/player_stats.json",
+      "bytes": 4196893,
+      "changed": false,
+      "sha256": "b0a033fd99d2627e0ec20670b484ee0d530c843d106d75d29e5fdc7dc2412652"
+    },
+    {
+      "path": "data/womens_cbb/players.json",
+      "bytes": 1074571,
+      "changed": false,
+      "sha256": "c2ba418f5e0de8d79fe8525572543f089edc61b2742cc4d9e04d441ffc3e731d"
+    },
+    {
+      "path": "data/womens_cbb/schedule.json",
+      "bytes": 699318,
+      "changed": true,
+      "sha256": "1c9f8960819c45a90f11b754fe0907d7d86142dbb62567adb50e8b0c21e5bdeb"
+    },
+    {
+      "path": "data/womens_cbb/teams.json",
+      "bytes": 202685,
+      "changed": false,
+      "sha256": "48e16c671005fc477b22d445d73672319e7fc7b32293a05b70cc7ddaebc3d2ea"
+    },
+    {
+      "path": "data/womens_softball/player_stats.json",
+      "bytes": 85,
+      "changed": false,
+      "sha256": "4b794be435f311846c0c0ea0394edc9c36b823c7428277bd910a6636e11d31dd"
+    },
+    {
+      "path": "data/womens_softball/players.json",
+      "bytes": 456420,
+      "changed": false,
+      "sha256": "670cf3f284ed7487bf821ca12d953253a6b2b3db6d6912d5d4610430d22470db"
+    },
+    {
+      "path": "data/womens_softball/schedule.json",
+      "bytes": 31162,
+      "changed": false,
+      "sha256": "8819af8e6744cd570b274a3ef3d087f1b0f656980df1f4d52dcf41d271453c91"
+    },
+    {
+      "path": "data/womens_softball/teams.json",
+      "bytes": 244056,
+      "changed": false,
+      "sha256": "7e1d34b132ac5341fbe258e223a5557266a52aaf8d1f188179c82eac7d33ba9d"
+    },
+    {
+      "path": "data/womens_volleyball/player_stats.json",
+      "bytes": 87,
+      "changed": false,
+      "sha256": "0c89df5d7ad9c806e559e861530f584384f927072e74ea7948a4742167fa5673"
+    },
+    {
+      "path": "data/womens_volleyball/players.json",
+      "bytes": 511414,
+      "changed": false,
+      "sha256": "4c72d238f191f8845da7469d1dedc4ca8868bee38fc618d9830a14d0588b0bcd"
+    },
+    {
+      "path": "data/womens_volleyball/schedule.json",
+      "bytes": 90969,
+      "changed": false,
+      "sha256": "684ef8ba09dd6fef907596e4f805e58019e699c18b37ce92a2c5fe49f9ee95c7"
+    },
+    {
+      "path": "data/womens_volleyball/teams.json",
+      "bytes": 199978,
+      "changed": false,
+      "sha256": "938bd1768c89bd02a83731c909bd45200ca6f551b13e13684e47b1ecfa8be876"
+    }
+  ],
+  "api_requests": 137,
+  "problems": []
+}
