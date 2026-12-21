@@ -1,0 +1,43 @@
+name: Sync static JSON
+
+on:
+  schedule:
+    - cron: "15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-static-json
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Export static JSON
+        run: python3 scripts/export_static_json.py --out data --workers 3
+
+      - name: Commit and push if data changed
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/
+            git commit -m "chore(data): hourly static JSON sync"
+            git push origin HEAD:main
+          fi
+
+      - name: Purge jsDelivr cache for meta.json
+        run: curl -sS "https://purge.jsdelivr.net/gh/mysportzpicks/mysportzpicks@main/data/meta.json" || true
