@@ -1,8 +1,10 @@
 name: Sync static JSON
 
+# Hourly schedule disabled: scheduled GitHub Actions runs hit Cloudflare's 403
+# challenge on /db-hub/sports-api.php, and the site is moving to strictly
+# visitor-driven on-demand updates so nothing runs when there is no traffic.
+# workflow_dispatch is kept so this can still be run manually if needed.
 on:
-  schedule:
-    - cron: "15 * * * *"
   workflow_dispatch:
 
 permissions:
